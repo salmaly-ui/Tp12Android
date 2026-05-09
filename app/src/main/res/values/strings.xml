@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tracking</string>
+    <string name="location_acquired">Position: %.6f, %.6f</string>
+    <string name="gps_enabled">GPS active:</string>
+    <string name="gps_disabled">GPS desactive:</string>
+    <string name="gps_status_change">Statut</string>
+    <string name="permission_denied">Permission requise</string>
+    <string name="map_button">Voir la carte</string>
+</resources>
